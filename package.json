@@ -1,0 +1,16 @@
+{
+  "name": "klassque-landing",
+  "version": "1.0.0",
+  "description": "Professional landing page for Klassque Communication Cyber",
+  "author": "Klassque Team",
+  "license": "MIT",
+  "private": true,
+  "keywords": [
+    "klassque",
+    "communication",
+    "cyber",
+    "training",
+    "certification",
+    "landing-page"
+  ]
+}
